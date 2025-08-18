@@ -40,9 +40,10 @@ An **external route** is a route **learned from outside the current routing prot
 | Static                 | 1        |
 | EIGRP (internal)       | 90       |
 | OSPF                   | 110      |
+| OSPF External (E1/E2)  | 110      |
 | RIP                    | 120      |
 | EIGRP (external)       | 170      |
-| OSPF External (E1/E2)  | 110      |
+
 
 
 
