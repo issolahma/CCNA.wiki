@@ -28,6 +28,6 @@ LLQ, PQ
 | **CBWFQ**| Class-Based WFQ             | Mixed traffic (voice, video, data) | Bandwidth guarantees per class | Enterprise networks | Does not guarantee low latency for voice |
 | **LLQ**  | Low Latency Queuing         | Real-time + data        | CBWFQ + strict priority | VoIP + critical apps | Modern replacement for PQ with policing |
 | **WRED** | Weighted Random Early Detection | TCP-based data (bulk transfers) | Early packet drop to prevent congestion | Congested links with TCP traffic | Drops lower-priority or large flows earlier |
-| **Policing** | Traffic Policing         | Any                     | Drops or marks excess traffic | Enforcing traffic contracts | Can introduce jitter and loss if used on voice |
-| **Shaping** | Traffic Shaping          | Any                     | Buffers excess traffic | Congested WAN links | Smooths traffic bursts, avoids loss |
+| **Policing** | Traffic Policing         | Any                     | **Drops or marks excess traffic** | Enforcing traffic contracts | Can introduce jitter and loss if used on voice |
+| **Shaping** | Traffic Shaping          | Any                     | **Buffers excess traffic** | Congested WAN links | Smooths traffic bursts, avoids loss |
 
