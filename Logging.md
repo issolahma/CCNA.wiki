@@ -68,3 +68,11 @@ When a level is specified in the logging trap level command, the router is confi
   - Routing instance flapped
   - Interface reset or reinitialized
   - Configuration chang
+
+---
+### Divers
+A syslog facility is a categorization or tag used to identify the source or origin of a log message, such as which system process, application, or service generated it.
+
+**Syslog Facility** = Source Identifier
+
+Used to determine which process or subsystem generated the log message.
