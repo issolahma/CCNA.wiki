@@ -18,6 +18,8 @@ LLQ, PQ
 
 * Policing is for control/enforcement; shaping is for smoothing traffic.
 
+* **Marking** is the QoS (Quality of Service) per-hop behavior that modifies the value of the **ToS** (Type of Service) field in an IPv4 packet header.
+
 # 🎛️ QoS Tools Comparison Table
 
 | QoS Tool | Full Name                   | Traffic Type Optimized | Behavior | Best For | Notes |
