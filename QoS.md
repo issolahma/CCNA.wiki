@@ -10,9 +10,11 @@ LLQ, PQ
 
 ### Key Insights:
 
-* Use **PQ or LLQ for voice** to ensure low latency.
+* Use **PQ or LLQ for voice** to ensure low latency. 
 
-* Use WRED for data-heavy networks to avoid congestion collapse (TCP-sensitive).
+* Use **Priority Queuing (PQ)** when you need to **prioritize voice traffic in a data-heavy network**. It ensures voice quality by giving it top priority in transmission.
+
+* Use WRED for data-heavy networks to avoid congestion collapse (TCP-sensitive). **WRED (Weighted Random Early Detection)**: Used for congestion avoidance by **randomly dropping packets** — not ideal for voice, as voice is sensitive to packet loss.
 
 * WFQ and CBWFQ are great when fairness is needed across different flows or applications.
 
