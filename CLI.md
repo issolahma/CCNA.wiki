@@ -2,7 +2,7 @@
 
 ---
 
-## 1. VLAN Configuration
+## VLAN Configuration
 
 ```bash
 # Create VLAN and name it
@@ -16,7 +16,7 @@ Switch(config-if)\# switchport access vlan <VLAN_ID>
 ```
 ---
 
-## 2. NAT Configuration (PAT example)
+## NAT Configuration (PAT example)
 ```bash
 # Define inside and outside interfaces
 Router(config)\# interface <inside_interface>
@@ -31,7 +31,7 @@ Router(config)\# ip nat inside source list 1 interface <outside_interface> overl
 ```
 ---
 
-## 3. ACL Configuration (Standard and Extended)
+## ACL Configuration (Standard and Extended)
 ```bash
 # Standard ACL (filter by source IP)
 Router(config)\# access-list <1-99> permit/deny <source_ip> <wildcard_mask>
@@ -40,7 +40,7 @@ Router(config-if)\# ip access-group <acl_number> in|out
 ```
 ---
 
-## 4. VTP Configuration
+## VTP Configuration
 ```bash
 # Set VTP domain
 Switch(config)\# vtp domain <domain_name>
@@ -72,5 +72,48 @@ Switch(config-if)\# spanning-tree portfast
 # Enable BPDU guard on portfast ports
 Switch(config-if)\# spanning-tree bpduguard enable
 ```
+
+## OSPF
+# OSPF CLI Commands Cheat Sheet (CCNA Focus)
+
+| Command                               | Mode               | Description                              |
+|-------------------------------------|--------------------|------------------------------------------|
+| **router ospf [process-id]**          | Global Config      | Starts OSPF routing process               |
+| **router-id [ip-address]**             | Router Config (inside `router ospf`) | Sets router ID manually                   |
+| **network [network] [wildcard] area [id]** | Router Config (inside `router ospf`) | Enables OSPF on interfaces matching network |
+| **show ip ospf neighbor**               | Exec Mode          | Shows OSPF neighbor adjacencies           |
+| **show ip route ospf**                  | Exec Mode          | Shows OSPF-learned routes                   |
+| **show ip ospf database**               | Exec Mode          | Displays OSPF link-state database           |
+| **interface [type/number]**              | Global Config      | Enter interface configuration mode         |
+| **ip ospf cost [value]**                 | Interface Config   | Sets OSPF cost on the interface             |
+| **passive-interface [interface]**       | Router Config (inside `router ospf`) | Stops OSPF hellos on interface (no neighborship) |
+| **ip ospf authentication message-digest** | Interface Config   | Enables MD5 authentication on interface     |
+| **ip ospf message-digest-key [key-id] md5 [password]** | Interface Config   | Configures MD5 key for OSPF authentication   |
+| **clear ip ospf process**                | Exec Mode          | Restarts the OSPF routing process           |
+
+---
+
+## Quick Reference Modes
+
+- **Global Config**: `configure terminal`
+- **Router Config**: Inside OSPF process (after `router ospf [id]`)
+- **Interface Config**: After `interface [type/number]`
+- **Exec Mode**: Normal privileged mode (e.g., `show` commands)
+
+---
+
+## Example Minimal OSPF Config
+
+```plaintext
+configure terminal
+router ospf 1
+ router-id 1.1.1.1
+ network 192.168.10.0 0.0.0.255 area 0
+ network 10.0.0.0 0.0.0.255 area 1
+exit
+interface GigabitEthernet0/0
+ ip ospf cost 10
+exit
+
 
 
