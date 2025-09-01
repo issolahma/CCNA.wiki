@@ -1,4 +1,4 @@
-# WPA2 vs WPA3 - CCNA-Oriented Comparison
+# WPA2 vs WPA3
 
 | Feature                    | WPA2                             | WPA3                                   |
 |----------------------------|----------------------------------|----------------------------------------|
@@ -18,7 +18,7 @@
 
 > ✅ **Tip**: For the CCNA exam, remember **SAE = WPA3-Personal** and **PMF = Mandatory in WPA3**.
 
-# PMF (Protected Management Frames) - CCNA-Oriented
+# PMF (Protected Management Frames)
 
 ## 🔍 What is PMF?
 
@@ -65,6 +65,64 @@ Without PMF, attackers can:
 - Defined in **802.11w**
 
 > 💡 **CCNA Tip**: PMF enhances Wi-Fi security by protecting management frames. It’s mandatory in WPA3 and helps defend against disconnection attacks.
+
+# IEEE 802.11 Standards Summary
+
+| Standard     | Frequency Band     | Max Data Rate     | Modulation/Notes                                 | Year |
+|--------------|--------------------|-------------------|--------------------------------------------------|------|
+| **802.11**   | 2.4 GHz            | 2 Mbps            | Original standard, DSSS and FHSS                | 1997 |
+| **802.11a**  | 5 GHz              | 54 Mbps           | OFDM, less interference, shorter range          | 1999 |
+| **802.11b**  | 2.4 GHz            | 11 Mbps           | DSSS, longer range than 802.11a                 | 1999 |
+| **802.11g**  | 2.4 GHz            | 54 Mbps           | OFDM (backward-compatible with b)               | 2003 |
+| **802.11n**  | 2.4 & 5 GHz        | 600 Mbps (theoretical) | MIMO, channel bonding (20/40 MHz)             | 2009 |
+| **802.11ac** | 5 GHz              | ~1.3 Gbps (Wave 1), >3 Gbps (Wave 2) | MU-MIMO, wider channels (80/160 MHz)    | 2013 |
+| **802.11ax** | 2.4 & 5 GHz (Wi-Fi 6) | ~9.6 Gbps       | OFDMA, BSS Coloring, Target Wake Time (TWT)     | 2019 |
+| **802.11be** | 6 GHz (Wi-Fi 7)    | >30 Gbps (projected) | Multi-Link Operation, Enhanced OFDMA        | Est. 2024 |
+| **802.11e**  | N/A                | QoS enhancements   | Quality of Service for VoIP/video               | 2005 |
+| **802.11i**  | N/A                | WPA2 Security      | Introduced AES and CCMP                         | 2004 |
+| **802.11w**  | N/A                | PMF Support        | Protects management frames                      | 2009 |
+| **802.11r**  | N/A                | Fast Roaming       | Seamless transition between APs (FT)            | 2008 |
+| **802.11k**  | N/A                | Radio Management   | Optimizes AP selection and roaming              | 2008 |
+| **802.11v**  | N/A                | Network Management | Enhances client steering and device management  | 2011 |
+
+# 🧠 802.11 Amendments (w, r, k, v) - CCNA Mnemonics
+
+| Standard     | Letter | Function                          | Easy Trick (Mnemonic)                              |
+|--------------|--------|-----------------------------------|----------------------------------------------------|
+| **802.11w**  | W      | **Protects management frames**    | **W = Warn** → Prevents spoofed disconnects        |
+| **802.11r**  | R      | **Fast roaming between APs**      | **R = Roam** → Enables quick re-authentication     |
+| **802.11k**  | K      | **Provides AP info to clients**   | **K = Knowledge** → Helps devices pick best AP     |
+| **802.11v**  | V      | **Network-assisted roaming**      | **V = Vote** → APs "vote" or steer clients better  |
+
+---
+
+## 🎓 How to Remember Them Together
+
+### 🔠 **“W-R-K-V” = Warn, Roam, Know, Vote**
+
+- **W = Warn** me about spoofed frames
+- **R = Roam** fast between APs
+- **K = Know** which AP is best
+- **V = Vote** me to the best AP (steering)
+
+> 🧠 Think of it as:  
+> "Wi-Fi clients need to **Warn**, **Roam**, **Know**, and **Vote** to stay secure and connected."
+
+---
+
+## ✅ CCNA Exam Notes
+
+| Standard  | Key Use Case                     | Mandatory in WPA3? |
+|-----------|----------------------------------|---------------------|
+| 802.11w   | Protects deauth/disassoc frames  | ✅ Yes               |
+| 802.11r   | Seamless transition between APs  | 🚫 No (optional)     |
+| 802.11k   | Assists AP selection             | 🚫 No (optional)     |
+| 802.11v   | Improves client steering         | 🚫 No (optional)     |
+
+> 💡 Tip: These standards **work together** in modern Wi-Fi networks for fast, secure, and efficient roaming.
+
+
+---
 
 
 # 🛠️ Passive Client Mode
