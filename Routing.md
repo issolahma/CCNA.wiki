@@ -68,3 +68,15 @@
   - The router checks **AD first** → chooses more trusted protocol
   - Then within that protocol → chooses the path with **lowest metric**
 
+# Recursive Static Route
+
+## What is a Recursive Static Route?
+
+A **recursive static route** is a static route where the **next-hop IP address** is specified instead of an outgoing interface.
+
+## How It Works
+
+- The router uses the **next-hop IP address** in the static route.
+- To forward packets, the router **must first determine how to reach this next-hop IP**.
+- This means the router **recursively looks up** its routing table to find a route to the next-hop IP address.
+- Once the router knows the **outgoing interface** to reach the next-hop IP, it forwards the packet accordingly.
