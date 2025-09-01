@@ -115,5 +115,8 @@ interface GigabitEthernet0/0
  ip ospf cost 10
 exit
 
+show ip protocols
+clear ip ospf process
+
 
 
