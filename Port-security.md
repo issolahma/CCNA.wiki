@@ -28,8 +28,8 @@ It helps:
 - `Sticky`: Learned dynamically and saved as static (persistent)
 
 ### Violation Modes:
-- **Protect**: Drops unknown traffic silently
-- **Restrict**: Drops unknown traffic and logs it
+- **Protect**: Drops unknown traffic **silently**
+- **Restrict**: Drops unknown traffic and **logs it**
 - **Shutdown**: Disables the port (default and most severe)
 
 ### Example Command Snippet:
