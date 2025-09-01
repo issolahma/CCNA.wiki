@@ -18,6 +18,54 @@
 
 > ✅ **Tip**: For the CCNA exam, remember **SAE = WPA3-Personal** and **PMF = Mandatory in WPA3**.
 
+# PMF (Protected Management Frames) - CCNA-Oriented
+
+## 🔍 What is PMF?
+
+**PMF** stands for **Protected Management Frames**, defined in the **IEEE 802.11w** amendment.  
+It secures Wi-Fi **management frames**, which are critical for maintaining wireless communication.
+
+---
+
+## 📡 What Are Management Frames?
+
+Management frames control operations like:
+- Association / Disassociation
+- Authentication / Deauthentication
+- Beacons and Probes
+
+These frames were originally **unencrypted**, making them easy targets for attackers.
+
+---
+
+## ⚠️ Why is PMF Important?
+
+Without PMF, attackers can:
+- **Spoof deauthentication frames** to force disconnects (DoS attacks)
+- Perform **Man-in-the-Middle (MitM)** attacks
+- Exploit unprotected Wi-Fi control mechanisms
+
+---
+
+## 🔐 PMF in WPA Standards
+
+| WPA Version     | PMF Support              |
+|-----------------|--------------------------|
+| **WPA2**        | Optional (not widely enforced) |
+| **WPA3**        | ✅ **Mandatory**              |
+
+---
+
+## ✅ Summary (CCNA Key Points)
+
+- **PMF = Protected Management Frames**
+- Encrypts and authenticates Wi-Fi control traffic
+- **Prevents spoofing attacks** (e.g., fake deauth/disassoc)
+- **Required in WPA3**, optional in WPA2
+- Defined in **802.11w**
+
+> 💡 **CCNA Tip**: PMF enhances Wi-Fi security by protecting management frames. It’s mandatory in WPA3 and helps defend against disconnection attacks.
+
 
 # 🛠️ Passive Client Mode
 
