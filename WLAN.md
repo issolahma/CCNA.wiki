@@ -123,6 +123,39 @@ Without PMF, attackers can:
 
 
 ---
+# AP Deployment 
+
+## 🧠 Explanation of Options
+
+| Option                       | Description                                                                 |
+|-----------------------------|-----------------------------------------------------------------------------|
+| **A. Autonomous AP**         | ✅ **Standalone (Fat) AP** – Handles all functions locally, no controller needed. |
+| **B. Cloud-based AP**        | Managed via a **cloud controller** – still requires external control logic.   |
+| **C. Lightweight AP**        | Needs a **WLC (Wireless LAN Controller)** – control plane is offloaded.       |
+| **D. Embedded AP**           | AP is part of another device (e.g., router) – not specifically standalone.   |
+
+---
+
+## 🔑 Key Terms
+
+- **Autonomous AP (Fat AP):**  
+  - Works independently  
+  - No controller required  
+  - Suitable for **small networks**
+
+- **Lightweight AP (Thin AP):**  
+  - Requires **WLC**  
+  - Used in **large enterprise** setups
+
+---
+
+## ✅ CCNA Exam Tip
+
+- **Autonomous = No controller**
+- **Lightweight = Needs WLC**
+- **Cloud = Controller is remote**
+- **Embedded = Depends on host device**
+
 
 
 # 🛠️ Passive Client Mode
