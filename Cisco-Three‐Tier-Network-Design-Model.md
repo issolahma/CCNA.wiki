@@ -1,10 +1,10 @@
-# Cisco Three-Tier Network Design Model (CCNA Focus)
+## Cisco Three-Tier Network Design Model
 
 Cisco's hierarchical network model improves **scalability**, **manageability**, and **troubleshooting** by dividing the network into three layers:
 
----
 
-## 🟦 Core Layer
+
+### 🟦 Core Layer
 - **Role**: Network backbone
 - **Key features**:
   - High-speed **switching**
@@ -12,9 +12,9 @@ Cisco's hierarchical network model improves **scalability**, **manageability**, 
   - No policy enforcement or packet manipulation
 - **CCNA Tip**: Keep the core simple and fast — avoid ACLs and routing here.
 
----
 
-## 🟧 Distribution Layer (Aggregation Layer)
+
+### 🟧 Distribution Layer (Aggregation Layer)
 - **Role**: Intermediate layer between core and access
 - **Functions**:
   - **InterVLAN routing**
@@ -25,9 +25,9 @@ Cisco's hierarchical network model improves **scalability**, **manageability**, 
   - **Next-hop redundancy**
 - **CCNA Tip**: This is the **ideal layer for policy control and routing** decisions.
 
----
 
-## 🟩 Access Layer
+
+### 🟩 Access Layer
 - **Role**: Provides **network access** to endpoints (PCs, printers, IP phones)
 - **Functions**:
   - **Network Admission Control (NAC)**
@@ -42,14 +42,12 @@ Cisco's hierarchical network model improves **scalability**, **manageability**, 
 
 ---
 
-## ✅ Quick Summary for CCNA:
+### ✅ Quick Summary for CCNA:
 | Layer        | Role                      | Key Features                         |
 |--------------|---------------------------|--------------------------------------|
 | Core         | Fast transport            | High speed, no filtering             |
 | Distribution | Policy & routing control  | ACLs, InterVLAN routing, redundancy  |
 | Access       | Endpoint connectivity     | NAC, port security, VLANs           |
 
----
 
-**Exam Tip:** Know which features belong to which layer. Expect scenario-based questions on where to implement ACLs, VLANs, or routing functions.
 
