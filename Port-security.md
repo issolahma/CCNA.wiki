@@ -1,5 +1,12 @@
 # 🔐 Port Security – Summary
 
+| Violation Mode | Traffic from Unknown MAC | Port Status       | Syslog Message | Violation Counter | Use Case / Notes                        |
+|----------------|---------------------------|-------------------|----------------|-------------------|------------------------------------------|
+| **Protect**    | Dropped                   | Remains Up        | ❌ No          | ❌ Not Incremented | Silent drop of packets; lowest impact   |
+| **Restrict**   | Dropped                   | Remains Up        | ✅ Yes         | ✅ Incremented     | Logs and counts violations              |
+| **Shutdown**   | Dropped                   | **Error-Disabled**| ✅ Yes         | ✅ Incremented     | Most severe; port must be manually/auto recovered |
+
+
 ## 🎯 What Is Port Security?
 **Port security** is a **Layer 2 switch feature** that allows you to **control and limit** the number of **MAC addresses** allowed on a specific physical switch port.
 
