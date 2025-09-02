@@ -1,18 +1,3 @@
-## 🔐 Cisco WLC Security Mechanisms
-
-### ✅ Layer 2 Security Mechanisms
-| Setting      | Description                                      |
-|--------------|--------------------------------------------------|
-| WPA + WPA2   | Encryption and authentication (PSK or 802.1X)    |
-| 802.1X       | EAP-based authentication using RADIUS server     |
-
-### 🌐 Layer 3 Security Mechanisms (for WLAN)
-| Setting      | Description                                      |
-|--------------|--------------------------------------------------|
-| Web Policy   | Captive portal requiring user interaction/login  |
-| Passthrough  | Allows access after accepting terms or redirect  |
-
-
 # WPA2 vs WPA3
 
 | Feature                    | WPA2                             | WPA3                                   |
