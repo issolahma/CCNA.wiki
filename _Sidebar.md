@@ -1,3 +1,7 @@
-Cisco Network Design Mode
----
+### Cisco Network Design Mode
+
 * [Three Tier](https://github.com/issolahma/CCNA/wiki/Cisco-Three‐Tier-Network-Design-Model)
+
+---
+
+* [Two Tier](https://github.com/issolahma/CCNA/wiki/Cisco-Two‐Tier-Network-Design-Model)
