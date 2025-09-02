@@ -1,4 +1,4 @@
-## 🔐 WLAN Security - CCNA Cheatsheet
+## 🔐 WLAN Security
 
 
 ### ✅ WLAN Security Levels
@@ -84,3 +84,17 @@ Common protocols: PEAP, EAP-TLS, EAP-FAST
 * Relying solely on MAC filtering
 
 * Disabling encryption
+
+
+### 🧠 CPU ACL vs Flex ACL
+
+| Feature           | **CPU ACL**                           | **Flex ACL**                         |
+|------------------|----------------------------------------|--------------------------------------|
+| 🎯 Purpose        | Control **access to the WLC itself**   | Control **traffic from clients**     |
+| 🔁 Traffic Type   | Control plane                          | Data plane                           |
+| 📌 Applied To     | Management interfaces (SSH, HTTP, etc) | WLANs (incoming client traffic)      |
+| 🛠 Use Case        | Restrict WLC access to trusted IPs     | Filter client traffic by IP, port    |
+
+
+
+
