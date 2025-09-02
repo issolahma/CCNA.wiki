@@ -1,19 +1,17 @@
-# Cisco Two-Tier Network Design Model (Collapsed-Core) — CCNA Focus
+## Cisco Two-Tier Network Design Model (Collapsed-Core)
 
 The **Two-Tier Network Design Model** (aka **Collapsed-Core**) simplifies the traditional Three-Tier architecture by **merging the Core and Distribution layers** into a single tier.
 
----
 
-## 🏗️ What Is the Collapsed-Core Model?
+### 🏗️ What Is the Collapsed-Core Model?
 
 - **Definition**: A simplified design where the **Core** layer is **collapsed into** the **Distribution** layer.
 - **Result**: Only two layers remain:
   - **Distribution Layer** (now includes Core functions)
   - **Access Layer**
 
----
 
-## 🟧 Collapsed Distribution/Core Layer
+### 🟧 Collapsed Distribution/Core Layer
 
 - **Performs both roles** of:
   - **Core layer**: high-speed switching, backbone traffic
@@ -25,9 +23,8 @@ The **Two-Tier Network Design Model** (aka **Collapsed-Core**) simplifies the tr
   - **Redundancy and load balancing**
   - **Routing protocols**
 
----
 
-## 🟩 Access Layer
+### 🟩 Access Layer
 
 - Same role as in the Three-Tier Model:
   - **Provides endpoint access**
@@ -35,9 +32,8 @@ The **Two-Tier Network Design Model** (aka **Collapsed-Core**) simplifies the tr
   - **Port security**
   - **NAC (Network Admission Control)**
 
----
 
-## 🔄 Two-Tier vs. Three-Tier Comparison
+### 🔄 Two-Tier vs. Three-Tier Comparison
 
 | Feature                     | Two-Tier (Collapsed-Core)        | Three-Tier                          |
 |----------------------------|----------------------------------|-------------------------------------|
@@ -48,7 +44,6 @@ The **Two-Tier Network Design Model** (aka **Collapsed-Core**) simplifies the tr
 | Complexity                 | Lower                            | Higher                              |
 | Common Use                 | Small to medium networks         | Large enterprise networks           |
 
----
 
 ## ✅ When to Use Two-Tier Design
 
@@ -56,7 +51,6 @@ The **Two-Tier Network Design Model** (aka **Collapsed-Core**) simplifies the tr
 - Organizations where **cost and simplicity** are priorities
 - Where **high-speed core switching** can be handled by distribution switches
 
----
 
 ## 📝 CCNA Exam Tips
 
@@ -67,9 +61,8 @@ The **Two-Tier Network Design Model** (aka **Collapsed-Core**) simplifies the tr
 - Know that in this model, the **distribution switches handle both routing and backbone functions**
 - Be ready to **compare Two-Tier and Three-Tier** models in scenario-based questions
 
----
 
-## 🚀 Summary
+### 🚀 Summary
 
 | Layer        | Role                                                  |
 |--------------|-------------------------------------------------------|
