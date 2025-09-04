@@ -1,6 +1,6 @@
-# 🔐 Cisco IOS: `access-class` vs `access-group`
+## 🔐 Cisco IOS: `access-class` vs `access-group`
 
-## 🔄 Summary Table
+### 🔄 Summary Table
 
 | Feature                        | `access-class`                            | `access-group`                                |
 |-------------------------------|--------------------------------------------|------------------------------------------------|
