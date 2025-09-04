@@ -11,4 +11,5 @@
 | **Syntax**                    | `access-class <ACL> in [| out]`            | `ip access-group <ACL> in [| out]`             |
 
 access-class -> VTY lines
+
 access-group -> Interfaces
