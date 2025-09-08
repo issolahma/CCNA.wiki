@@ -74,7 +74,7 @@ Switch(config-if)\# spanning-tree bpduguard enable
 ```
 
 ## OSPF
-# OSPF CLI Commands Cheat Sheet (CCNA Focus)
+### OSPF CLI Commands Cheat Sheet
 
 | Command                               | Mode               | Description                              |
 |-------------------------------------|--------------------|------------------------------------------|
@@ -93,7 +93,7 @@ Switch(config-if)\# spanning-tree bpduguard enable
 
 ---
 
-## Quick Reference Modes
+#### Quick Reference Modes
 
 - **Global Config**: `configure terminal`
 - **Router Config**: Inside OSPF process (after `router ospf [id]`)
@@ -102,7 +102,7 @@ Switch(config-if)\# spanning-tree bpduguard enable
 
 ---
 
-## Example Minimal OSPF Config
+#### Example Minimal OSPF Config
 
 ```plaintext
 configure terminal
@@ -117,6 +117,20 @@ exit
 
 show ip protocols
 clear ip ospf process
+```
 
+---
 
+## IPv6
+```bash
+ipv6 unicast-routing
+```
+
+---
+
+## QoS
+```bash
+class-map
+policy-map
+```
 
