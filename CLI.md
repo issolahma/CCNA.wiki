@@ -138,7 +138,7 @@ policy-map
 ## Discovery Protocols
 **CDP vs LLDP**
 
-```bash
+```cisco
 # Global
 (config) no cdp run
 (config) no lldp run
@@ -148,3 +148,25 @@ policy-map
 (config-if) no lldp transmit
 (config-if) no lldp receive
 ```
+
+---
+
+## First Hop Redundancy Protocol
+HSRP vs VRRP vs GLBP
+
+```cisco
+# HSRP
+show standby
+
+# Enable HSRP on an interface
+(config-if)# standby 1 ip 192.168.0.1
+# Configure HSRP version on an interface
+(config-if)# standby 1 version 2
+# Configure the HSRP hello timer and hold timer in seconds (hello-hold)
+(config-if)# standby 1 timers 2 6
+# Configure the HSRP hello timer and hold timer in milliseconds
+(config-if)# standby 1 timers msec 200 msec 600
+
+#TODO...
+```
+
