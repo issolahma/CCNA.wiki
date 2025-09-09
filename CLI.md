@@ -2,7 +2,7 @@
 
 ---
 
-## VLAN Configuration
+## VLAN
 
 ```bash
 # Create VLAN and name it
@@ -16,7 +16,7 @@ Switch(config-if)\# switchport access vlan <VLAN_ID>
 ```
 ---
 
-## NAT Configuration (PAT example)
+## NAT-PAT
 ```bash
 # Define inside and outside interfaces
 Router(config)\# interface <inside_interface>
@@ -31,7 +31,7 @@ Router(config)\# ip nat inside source list 1 interface <outside_interface> overl
 ```
 ---
 
-## ACL Configuration (Standard and Extended)
+## ACL
 ```bash
 # Standard ACL (filter by source IP)
 Router(config)\# access-list <1-99> permit/deny <source_ip> <wildcard_mask>
@@ -40,7 +40,7 @@ Router(config-if)\# ip access-group <acl_number> in|out
 ```
 ---
 
-## VTP Configuration
+## VTP
 ```bash
 # Set VTP domain
 Switch(config)\# vtp domain <domain_name>
@@ -53,7 +53,7 @@ Switch(config)\# vtp password <password>
 ```
 ---
 
-## STP Configuration (Common commands)
+## STP
 ```bash
 # Enable Rapid PVST+ (default on many switches)
 Switch(config)\# spanning-tree mode rapid-pvst
@@ -75,7 +75,6 @@ Switch(config-if)\# spanning-tree bpduguard enable
 ---
 
 ## OSPF
-### OSPF CLI Commands Cheat Sheet
 
 | Command                               | Mode               | Description                              |
 |-------------------------------------|--------------------|------------------------------------------|
@@ -94,7 +93,7 @@ Switch(config-if)\# spanning-tree bpduguard enable
 
 ---
 
-#### Quick Reference Modes
+**Quick Reference Modes**
 
 - **Global Config**: `configure terminal`
 - **Router Config**: Inside OSPF process (after `router ospf [id]`)
@@ -103,7 +102,7 @@ Switch(config-if)\# spanning-tree bpduguard enable
 
 ---
 
-#### Example Minimal OSPF Config
+**Example Minimal OSPF Config**
 
 ```plaintext
 configure terminal
@@ -137,7 +136,7 @@ policy-map
 ---
 
 ## Discovery Protocols
-### CDP vs LLDP
+**CDP vs LLDP**
 
 ```bash
 # Global
