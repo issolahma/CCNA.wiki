@@ -133,4 +133,18 @@ ipv6 unicast-routing
 class-map
 policy-map
 ```
+---
 
+## Discovery Protocols
+### CDP vs LLDP
+
+```bash
+# Global
+(config) no cdp run
+(config) no lldp run
+
+# Interfaces
+(config-if) no cdp enable
+(config-if) no lldp transmit
+(config-if) no lldp receive
+```
