@@ -72,6 +72,7 @@ Switch(config-if)\# spanning-tree portfast
 # Enable BPDU guard on portfast ports
 Switch(config-if)\# spanning-tree bpduguard enable
 ```
+---
 
 ## OSPF
 ### OSPF CLI Commands Cheat Sheet
